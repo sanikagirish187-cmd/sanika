@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- This line makes the page scale properly on phones (needed for responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOUR NAME | Portfolio</title>
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION BAR ========== -->
+  <header class="navbar">
+    <a href="#home" class="logo">YourName</a>
+
+    <!-- Hamburger button: only visible on mobile (see CSS). JS toggles the menu. -->
+    <button id="menu-btn" class="menu-btn" aria-label="Toggle menu">&#9776;</button>
+
+    <nav>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="theme-btn" class="theme-btn" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <main>
+
+    <!-- ========== 1. HOME ========== -->
+    <section id="home" class="hero">
+      <p class="hello">Hello, I'm</p>
+      <h1>SANIKA K.G</h1>
+      <!-- JS will rotate the words inside this span -->
+      <h2>I am a <span id="typing-text">Student</span></h2>
+      <p class="tagline">Currently, I am pursuing my degree at ATME College</p>
+      <a href="#projects" class="btn">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </section>
+
+    <!-- ========== 2. ABOUT ME ========== -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <p>
+        Write 3 to 4 sentences here: who you are, what you are studying,
+        what you enjoy building, and what you want to learn next.
+      </p>
+    </section>
+
+    <!-- ========== 3. EDUCATION ========== -->
+    <section id="education" class="section alt">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="card">
+          <h3>B.E. in Computer Science &amp; Engineering</h3>
+          <p>ATME college of Engineering,Mysuru</p>
+          <p class="muted">20XX – 20XX</p>
+        </div>
+        <div class="card">
+          <h3>Pre-University (PUC) / 12th</h3>
+          <p>Times PU College,Hassan</p>
+          <p class="muted">20XX – 20XX</p>
+        </div>
+        <div class="card">
+          <h3>SSLC / 10th</h3>
+          <p>Times Internation School, Hassan</p>
+          <p class="muted">20XX</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. TECHNICAL SKILLS ========== -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <!-- data-level controls the bar width (0-100). JS reads it. -->
+        <div class="skill">
+          <span>HTML</span>
+          <div class="bar"><div class="fill" data-level="70"></div></div>
+        </div>
+        <div class="skill">
+          <span>CSS</span>
+          <div class="bar"><div class="fill" data-level="60"></div></div>
+        </div>
+        <div class="skill">
+          <span>JavaScript</span>
+          <div class="bar"><div class="fill" data-level="45"></div></div>
+        </div>
+        <div class="skill">
+          <span>Java</span>
+          <div class="bar"><div class="fill" data-level="40"></div></div>
+        </div>
+      </div>
+      <p class="muted">Be honest with the percentages. Update them as you learn.</p>
+    </section>
+
+    <!-- ========== 5. PROJECTS ========== -->
+    <section id="projects" class="section alt">
+      <h2 class="section-title">Projects</h2>
+      <div class="project-grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>Short description: what it does and which tools you used.</p>
+          <a href="#" class="link">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>Short description: what it does and which tools you used.</p>
+          <a href="#" class="link">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>Short description: what it does and which tools you used.</p>
+          <a href="#" class="link">View on GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== 6. CONTACT ========== -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <form id="contact-form" class="form" novalidate>
+        <input type="text" id="name" placeholder="Your name" />
+        <input type="email" id="email" placeholder="Your email" />
+        <textarea id="message" rows="4" placeholder="Your message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-msg" class="form-msg"></p>
+      </form>
+      <p class="muted">
+        Email: you@example.com &nbsp;|&nbsp;
+        <a href="#" class="link">LinkedIn</a> &nbsp;|&nbsp;
+        <a href="#" class="link">GitHub</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> YOUR NAME. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
